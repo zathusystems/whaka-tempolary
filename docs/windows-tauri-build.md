@@ -55,16 +55,16 @@ These environment variables default to production if not set, but you can set th
 
 PowerShell:
 ```powershell
-$env:NEXT_PUBLIC_API_URL="https://pos.zathusystems.com/api"
-$env:NEXT_PUBLIC_API_BASE_URL="https://pos.zathusystems.com/api"
-$env:NEXT_PUBLIC_DJANGO_URL="https://pos.zathusystems.com"
+$env:NEXT_PUBLIC_API_URL="https://mwaka.handypos.online/api"
+$env:NEXT_PUBLIC_API_BASE_URL="https://mwaka.handypos.online/api"
+$env:NEXT_PUBLIC_DJANGO_URL="https://mwaka.handypos.online"
 ```
 
 Command Prompt (cmd):
 ```bat
-set NEXT_PUBLIC_API_URL=https://pos.zathusystems.com/api
-set NEXT_PUBLIC_API_BASE_URL=https://pos.zathusystems.com/api
-set NEXT_PUBLIC_DJANGO_URL=https://pos.zathusystems.com
+set NEXT_PUBLIC_API_URL=https://mwaka.handypos.online/api
+set NEXT_PUBLIC_API_BASE_URL=https://mwaka.handypos.online/api
+set NEXT_PUBLIC_DJANGO_URL=https://mwaka.handypos.online
 ```
 
 ## 4. Install dependencies

@@ -1967,7 +1967,7 @@ export default function PosPage() {
           try {
             console.log('[Order] Sending to backend with correct format:', JSON.stringify(payload));
             
-            const fullUrl = `${process.env.NEXT_PUBLIC_API_URL || 'https://pos3.express-travel-ticketing.online/api'}/sessions/orders/`;
+            const fullUrl = `${process.env.NEXT_PUBLIC_API_URL || 'https://mwaka.handypos.online/api'}/sessions/orders/`;
             const headers: Record<string, string> = {
               'Content-Type': 'application/json',
             };

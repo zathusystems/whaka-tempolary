@@ -29,13 +29,13 @@ echo [OK] All prerequisites found
 
 REM Ensure remote API defaults for build-time config
 if "%NEXT_PUBLIC_API_URL%"=="" (
-    set NEXT_PUBLIC_API_URL=https://pos.zathusystems.com/api
+    set NEXT_PUBLIC_API_URL=https://mwaka.handypos.online/api
 )
 if "%NEXT_PUBLIC_API_BASE_URL%"=="" (
-    set NEXT_PUBLIC_API_BASE_URL=https://pos.zathusystems.com/api
+    set NEXT_PUBLIC_API_BASE_URL=https://mwaka.handypos.online/api
 )
 if "%NEXT_PUBLIC_DJANGO_URL%"=="" (
-    set NEXT_PUBLIC_DJANGO_URL=https://pos.zathusystems.com
+    set NEXT_PUBLIC_DJANGO_URL=https://mwaka.handypos.online
 )
 
 REM Step 1: Install Node dependencies

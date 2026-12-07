@@ -11,8 +11,8 @@ const isDesktop = typeof window !== 'undefined' &&
    process.env.NEXT_PUBLIC_USE_LOCAL_BACKEND === 'true');
 
 // API Base URL
-export const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://pos.zathusystems.com/api';
-export const DJANGO_URL = process.env.NEXT_PUBLIC_DJANGO_URL || 'https://pos.zathusystems.com';
+export const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://mwaka.handypos.online/api';
+export const DJANGO_URL = process.env.NEXT_PUBLIC_DJANGO_URL || 'https://mwaka.handypos.online';
 
 // API Endpoints
 export const API_ENDPOINTS = {

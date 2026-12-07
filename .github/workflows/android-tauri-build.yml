@@ -23,9 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     env:
       NEXT_PUBLIC_APP_ENV: desktop
-      NEXT_PUBLIC_API_URL: ${{ vars.NEXT_PUBLIC_API_URL }}
-      NEXT_PUBLIC_API_BASE_URL: ${{ vars.NEXT_PUBLIC_API_BASE_URL }}
-      NEXT_PUBLIC_DJANGO_URL: ${{ vars.NEXT_PUBLIC_DJANGO_URL }}
+      NEXT_PUBLIC_API_URL: ${{ vars.NEXT_PUBLIC_API_URL || 'https://mwaka.handypos.online/api' }}
+      NEXT_PUBLIC_API_BASE_URL: ${{ vars.NEXT_PUBLIC_API_BASE_URL || 'https://mwaka.handypos.online/api' }}
+      NEXT_PUBLIC_DJANGO_URL: ${{ vars.NEXT_PUBLIC_DJANGO_URL || 'https://mwaka.handypos.online' }}
 
       ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
       ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}

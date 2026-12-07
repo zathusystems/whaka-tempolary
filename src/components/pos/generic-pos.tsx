@@ -465,7 +465,7 @@ const refreshFiscalReceiptDataFromBackend = async (order: Order): Promise<Order 
   }
 
   const response = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL || 'https://pos3.express-travel-ticketing.online/api'}/sessions/orders/${orderId}/`,
+    `${process.env.NEXT_PUBLIC_API_URL || 'https://mwaka.handypos.online/api'}/sessions/orders/${orderId}/`,
     {
       headers: {
         Authorization: `Bearer ${accessToken}`,

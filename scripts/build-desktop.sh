@@ -39,13 +39,13 @@ echo ""
 
 # Ensure remote API defaults for build-time config
 if [[ -z "${NEXT_PUBLIC_API_URL:-}" ]]; then
-    export NEXT_PUBLIC_API_URL="https://pos.zathusystems.com/api"
+    export NEXT_PUBLIC_API_URL="https://mwaka.handypos.online/api"
 fi
 if [[ -z "${NEXT_PUBLIC_API_BASE_URL:-}" ]]; then
-    export NEXT_PUBLIC_API_BASE_URL="https://pos.zathusystems.com/api"
+    export NEXT_PUBLIC_API_BASE_URL="https://mwaka.handypos.online/api"
 fi
 if [[ -z "${NEXT_PUBLIC_DJANGO_URL:-}" ]]; then
-    export NEXT_PUBLIC_DJANGO_URL="https://pos.zathusystems.com"
+    export NEXT_PUBLIC_DJANGO_URL="https://mwaka.handypos.online"
 fi
 
 # Install Node dependencies

@@ -10,9 +10,9 @@ create the following values. They are compiled into the desktop frontend.
 
 | Variable | Example |
 | --- | --- |
-| `NEXT_PUBLIC_API_URL` | `https://pos.express-travel-ticketing.online/api` |
-| `NEXT_PUBLIC_API_BASE_URL` | `https://pos.express-travel-ticketing.online/api` |
-| `NEXT_PUBLIC_DJANGO_URL` | `https://pos.express-travel-ticketing.online` |
+| `NEXT_PUBLIC_API_URL` | `https://mwaka.handypos.online/api` |
+| `NEXT_PUBLIC_API_BASE_URL` | `https://mwaka.handypos.online/api` |
+| `NEXT_PUBLIC_DJANGO_URL` | `https://mwaka.handypos.online` |
 
 ## Optional signing secrets
 

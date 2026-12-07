@@ -35,7 +35,7 @@ export interface SyncQueueItem {
   metadata?: Record<string, any>;
 }
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://pos3.express-travel-ticketing.online/api';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://mwaka.handypos.online/api';
 const SYNC_QUEUE_KEY = 'handypos-sync-queue';
 const SYNC_QUEUE_MIGRATION_KEY = 'handypos-sync-queue-migrated-v1';
 const AUTH_TOKENS_KEY = 'handypos-auth-tokens';

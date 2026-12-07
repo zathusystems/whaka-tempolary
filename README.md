@@ -157,7 +157,7 @@ GET /api/health/ → Backend verification
 
 **API base URL:**
 ```typescript
-const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://pos.zathusystems.com/api';
+const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://mwaka.handypos.online/api';
 ```
 
 ### 5. Offline-First Sync
@@ -200,7 +200,7 @@ python manage.py runserver 127.0.0.1:8000
 
 **Implementation:**
 - Tauri builds do not bundle the backend
-- Frontend talks to the remote API via `NEXT_PUBLIC_API_URL` (defaults to `https://pos.zathusystems.com/api`)
+- Frontend talks to the remote API via `NEXT_PUBLIC_API_URL` (defaults to `https://mwaka.handypos.online/api`)
 - Windows/Linux installers ship only the frontend + Tauri runtime
 
 ---
@@ -298,7 +298,7 @@ CORS_ALLOWED_ORIGINS = ['http://127.0.0.1:3000']
 ```
 
 **Backend base URL (build-time):**
-`NEXT_PUBLIC_API_URL` (default `https://pos.zathusystems.com/api`)
+`NEXT_PUBLIC_API_URL` (default `https://mwaka.handypos.online/api`)
 
 ### Tax Authority Compliance
 

@@ -16,13 +16,13 @@ if ! rustup target list --installed | grep -q "^x86_64-pc-windows-msvc$"; then
 fi
 
 if [[ -z "${NEXT_PUBLIC_API_URL:-}" ]]; then
-  export NEXT_PUBLIC_API_URL="https://pos.zathusystems.com/api"
+  export NEXT_PUBLIC_API_URL="https://mwaka.handypos.online/api"
 fi
 if [[ -z "${NEXT_PUBLIC_API_BASE_URL:-}" ]]; then
-  export NEXT_PUBLIC_API_BASE_URL="https://pos.zathusystems.com/api"
+  export NEXT_PUBLIC_API_BASE_URL="https://mwaka.handypos.online/api"
 fi
 if [[ -z "${NEXT_PUBLIC_DJANGO_URL:-}" ]]; then
-  export NEXT_PUBLIC_DJANGO_URL="https://pos.zathusystems.com"
+  export NEXT_PUBLIC_DJANGO_URL="https://mwaka.handypos.online"
 fi
 
 npm run build

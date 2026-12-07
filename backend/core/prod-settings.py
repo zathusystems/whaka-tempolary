@@ -93,7 +93,7 @@ DEFAULT_ALLOWED_HOSTS = [
     '0.0.0.0',
     '[::1]',  # IPv6 localhost
     '10.230.100.89',  # LAN access for mobile clients
-    'www.pos.zathusystems.com', 'pos.zathusystems.com', 'pos3.express-travel-ticketing.online'
+    'www.pos.zathusystems.com', 'pos.zathusystems.com', 'pos3.express-travel-ticketing.online', 'mwaka.handypos.online'
 ]
 
 ALLOWED_HOSTS = list(

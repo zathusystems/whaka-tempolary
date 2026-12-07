@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react';
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://pos3.express-travel-ticketing.online/api';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'https://mwaka.handypos.online/api';
 const HEALTH_URL = `${API_BASE_URL.replace(/\/$/, '')}/health/`;
 const DEFAULT_TIMEOUT_MS = 4000;
 const DEFAULT_MIN_INTERVAL_MS = 5000;
